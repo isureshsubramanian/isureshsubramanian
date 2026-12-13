@@ -1,0 +1,37 @@
+{
+  "owners": { "org": "Nertti-Technologies", "me": "isureshsubramanian" },
+  "families": [
+    { "id": "acc", "name": "Accessibility", "color": "#38e0a1", "gap": 1.1, "blurb": "Built from my own life with hearing loss." },
+    { "id": "app", "name": "Apps", "color": "#b583ff", "gap": 0.75, "blurb": "Finished products for people, not developers." },
+    { "id": "dev", "name": "Developer tools", "color": "#ffb547", "gap": 0.62, "blurb": "One line in Program.cs, a dashboard in your browser, nothing leaving your machine." },
+    { "id": "doc", "name": "Documents and data", "color": "#4da3ff", "gap": 0.62, "blurb": "Read, verify and sign documents locally." },
+    { "id": "sec", "name": "Security and audit", "color": "#ff5c7a", "gap": 0.62, "blurb": "Zero-knowledge, passwordless, audited." }
+  ],
+  "projects": [
+    { "name": "Saptham", "family": "acc", "owner": "org", "repo": "saptham", "desc": "Private, on-device live captions for Mac and iPhone, in Tamil, English and both." },
+    { "name": "LangCI", "family": "acc", "owner": "org", "repo": "LangCI", "desc": "An iPhone app for cochlear implant users.", "link": { "label": "App Store", "url": "https://apps.apple.com/in/app/langci/id6761967987" } },
+    { "name": "Sevi", "family": "acc", "owner": "me", "repo": "Sevi", "desc": "Sound decibels in the terminal prompt. Install with Homebrew." },
+    { "name": "Kosarakshaka", "family": "app", "owner": "org", "repo": "Kosarakshaka", "desc": "A map app where every fact on the map is also in the list beside it." },
+    { "name": "PixCap", "family": "app", "owner": "org", "repo": "PixCap", "desc": "Capture, annotate and beautify screenshots on macOS and Windows. No account, no telemetry." },
+    { "name": "Yojana", "family": "app", "owner": "org", "repo": "Yojana", "desc": "Serial-number and warranty management for hardware makers. .NET 10, React, Apache-2.0." },
+    { "name": "Minmini", "family": "dev", "owner": "org", "repo": "Minmini", "desc": "Pure .NET library for running BitNet b1.58 language models on ordinary CPUs, with no native toolchain." },
+    { "name": "CommentRapid", "family": "dev", "owner": "me", "repo": "CommentRapid", "desc": "Visual Studio extension that collapses C# comments beside the code, or saves and moves them to notes.", "link": { "label": "Marketplace", "url": "https://marketplace.visualstudio.com/items?itemName=SureshSubramanian.CommentRapid" } },
+    { "name": "DiffRapid", "family": "dev", "owner": "me", "repo": "DiffRapid", "desc": "Visual Studio solution and folder difference viewer and merge." },
+    { "name": "Hermex", "family": "dev", "owner": "org", "repo": "hermex", "desc": "In-process SMTP and IMAP server that captures the email your app sends, with a live web view.", "nuget": "Hermex" },
+    { "name": "Cachemix", "family": "dev", "owner": "org", "repo": "Cachemix", "desc": "See what is in your in-memory and Redis caches.", "nuget": "Cachemix" },
+    { "name": "Chronosix", "family": "dev", "owner": "org", "repo": "Chronosix", "desc": "A dashboard for in-process scheduled tasks.", "nuget": "Chronosix" },
+    { "name": "Telemetrix", "family": "dev", "owner": "org", "repo": "Telemetrix", "desc": "A local OpenTelemetry and tracing viewer.", "nuget": "Telemetrix" },
+    { "name": "FlagDeck", "family": "dev", "owner": "me", "repo": "FlagDeck", "desc": "Toggle feature flags per browser while you develop.", "nuget": "FlagDeck" },
+    { "name": "Synthetix", "family": "dev", "owner": "org", "repo": "Synthetix", "desc": "A source-generated object mapper with no runtime reflection.", "nuget": "Synthetix" },
+    { "name": "Quantix", "family": "dev", "owner": "org", "repo": "Quantix", "desc": "Compile-time message routing (mediator). Zero reflection, Native AOT ready.", "nuget": "Quantix" },
+    { "name": "Joust", "family": "doc", "owner": "org", "repo": "Joust", "desc": "High-performance .NET library for LanceDB, with LINQ queries and POCO mapping." },
+    { "name": "Stampd", "family": "doc", "owner": "org", "repo": "Stampd", "desc": "Self-hosted e-signature platform for .NET." },
+    { "name": "ZeroDep", "family": "doc", "owner": "org", "repo": "ZeroDep", "desc": "PDF structural analysis using only the .NET base class library.", "nuget": "ZeroDep" },
+    { "name": "Foliant", "family": "doc", "owner": "org", "repo": "Foliant", "desc": "Layout-aware PDF extraction for .NET. Fully local, verified page by page.", "nuget": "Foliant.Pipeline" },
+    { "name": "Thadam", "family": "sec", "owner": "me", "repo": "Thadam", "desc": "AI file audit. Leaves a trail of what was touched." },
+    { "name": "OmniSight", "family": "sec", "owner": "org", "repo": "OmniSight", "desc": "Cyber-focused situational-awareness platform." },
+    { "name": "stashr", "family": "sec", "owner": "org", "repo": "stashr", "desc": "Secrets vault with a Vault-compatible API. Pre-audit (v0.9): for evaluation and non-critical use." },
+    { "name": "TapInAuth", "family": "sec", "owner": "org", "repo": "TapInAuth", "desc": "Drop-in passwordless sign-in: passkeys, magic links, email and SMS codes." },
+    { "name": "Krypteia", "family": "sec", "owner": "org", "repo": "Krypteia", "desc": "Zero-knowledge encryption for .NET with a safe key-recovery flow." }
+  ]
+}
