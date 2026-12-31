@@ -7,11 +7,20 @@ your data on your own machine.
 
 Everything below is open source (Apache-2.0 or MIT), runs locally, and needs no account.
 
-<p align="center"><img src="cochlea.svg" alt="hear me out. Deaf dev, cochlear implant, coding since 1993. 25 open-source projects as dots on a spiral of equalizer bars shaped like a cochlea, lighting up one at a time with a live caption in the centre: accessibility at the centre, then apps, developer tools, documents and data, and security on the outer turn. Full list below." width="100%"></p>
+<p align="center"><img src="cochlea.svg" alt="hear me out. Deaf dev, cochlear implant, coding since 1993. 26 open-source projects as dots on a spiral of equalizer bars shaped like a cochlea, lighting up one at a time with a live caption in the centre: accessibility at the centre, then apps, developer tools, documents and data, and security on the outer turn. Full list below." width="100%"></p>
 
 <p align="center"><sub>செவி (sevi) means ear. The spiral is a cochlea: sound comes in from the outside and ends at the centre, where accessibility sits.</sub></p>
 
 ---
+
+### New: Agni
+
+**[Agni](https://github.com/isureshsubramanian/Agni)** · A programming language for .NET that catches bugs your tests can miss.
+
+You write what a function promises. Agni tries to prove it for every allowed input, and when it can break,
+shows you the input. Made for a time when AI writes both the code and its tests.
+
+[Try it](https://github.com/isureshsubramanian/Agni#try-it) · [Tell me where you got stuck](https://github.com/isureshsubramanian/Agni/discussions/153) · [![NuGet](https://img.shields.io/nuget/dt/Agni?label=NuGet)](https://www.nuget.org/packages/Agni)
 
 ### Accessibility
 

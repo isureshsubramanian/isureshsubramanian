@@ -143,8 +143,15 @@ md.push(`Everything below is open source (Apache-2.0 or MIT), runs locally, and 
 md.push(`<p align="center"><img src="cochlea.svg" alt="hear me out. Deaf dev, cochlear implant, coding since 1993. ${items.length} open-source projects as dots on a spiral of equalizer bars shaped like a cochlea, lighting up one at a time with a live caption in the centre: accessibility at the centre, then apps, developer tools, documents and data, and security on the outer turn. Full list below." width="100%"></p>\n`);
 md.push(`<p align="center"><sub>செவி (sevi) means ear. The spiral is a cochlea: sound comes in from the outside and ends at the centre, where accessibility sits.</sub></p>\n`);
 md.push(`---\n`);
+// A featured project gets its own section above the tables, and still counts as a dot on the spiral.
+for (const p of items.filter(i => i.featured)) {
+  md.push(`### New: ${p.name}\n`);
+  md.push(`**[${p.name}](${repoUrl(p)})** · ${p.desc}\n`);
+  md.push(`You write what a function promises. ${p.name} tries to prove it for every allowed input, and when it can break,\nshows you the input. Made for a time when AI writes both the code and its tests.\n`);
+  md.push(`[Try it](${repoUrl(p)}#try-it) · [Tell me where you got stuck](${repoUrl(p)}/discussions/153) · [![NuGet](https://img.shields.io/nuget/dt/${p.nuget}?label=NuGet)](https://www.nuget.org/packages/${p.nuget})\n`);
+}
 for (const f of data.families) {
-  const rows = items.filter(i => i.family === f.id);
+  const rows = items.filter(i => i.family === f.id && !i.featured);
   md.push(`### ${f.name}\n`);
   md.push(`${f.blurb}\n`);
   md.push(`| Project | What it does | Get it |\n|---|---|---|`);
