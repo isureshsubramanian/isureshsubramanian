@@ -14,6 +14,7 @@
     { "name": "Kosarakshaka", "family": "app", "owner": "org", "repo": "Kosarakshaka", "desc": "A map app where every fact on the map is also in the list beside it." },
     { "name": "PixCap", "family": "app", "owner": "org", "repo": "PixCap", "desc": "Capture, annotate and beautify screenshots on macOS and Windows. No account, no telemetry." },
     { "name": "Yojana", "family": "app", "owner": "org", "repo": "Yojana", "desc": "Serial-number and warranty management for hardware makers. .NET 10, React, Apache-2.0." },
+    { "name": "Agni", "family": "dev", "owner": "me", "repo": "Agni", "desc": "A programming language for .NET that catches bugs your tests can miss.", "nuget": "Agni", "featured": true },
     { "name": "Minmini", "family": "dev", "owner": "org", "repo": "Minmini", "desc": "Pure .NET library for running BitNet b1.58 language models on ordinary CPUs, with no native toolchain." },
     { "name": "CommentRapid", "family": "dev", "owner": "me", "repo": "CommentRapid", "desc": "Visual Studio extension that collapses C# comments beside the code, or saves and moves them to notes.", "link": { "label": "Marketplace", "url": "https://marketplace.visualstudio.com/items?itemName=SureshSubramanian.CommentRapid" } },
     { "name": "DiffRapid", "family": "dev", "owner": "me", "repo": "DiffRapid", "desc": "Visual Studio solution and folder difference viewer and merge." },
